@@ -183,9 +183,12 @@ git push
 
 ## Working with an AI coding assistant
 
-This project was built with an AI coding assistant. Here are the things I checked and changed in its output:
+-## Problems I ran into and how I fixed them
 
-- _(Write your own real examples here as you work. For example: a bug you found while testing, a guardrail you tightened, an eval case you added and why.)_
+- **Model not found (404):** the default Gemini model name had been retired. I listed the models available to my API key and made the model configurable through `.env`.
+- **Tests asked "Enter a number":** a stray `py.py` file in my Python install was shadowing the real `py` module that pytest imports. I found it with `py.__file__` and renamed it.
+- **A clearly excluded claim went to review instead of rejection:** the audit trail showed that earlier test claims in the database triggered the frequent-claims and duplicate checks. The guardrail was right; it taught me why each eval case runs on a fresh database.
+- I built this with an AI coding assistant, then tested, debugged and reviewed the code myself.
 
 ## Ideas for next steps
 
