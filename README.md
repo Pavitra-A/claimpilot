@@ -75,7 +75,8 @@ tests/            51 pytest tests (no API key needed)
 
 You need Python 3.10 or newer and VS Code.
 
-**1. Open the project in VS Code.** Unzip `claimpilot.zip`, then VS Code → *File → Open Folder* → select the `claimpilot` folder.
+**1. Get the code.** Clone the repo and open the folder in VS Code:
+`git clone https://github.com/Pavitra-A/claimpilot.git`
 
 **2. Open a terminal.** VS Code menu *Terminal → New Terminal*. It opens PowerShell inside the project folder.
 
