@@ -1,0 +1,19 @@
+# secrets — never upload your API key
+.env
+
+# local data
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+LEARNING_GUIDE.md
